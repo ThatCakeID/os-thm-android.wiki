@@ -1,4 +1,3 @@
-Page: Using Themes
 Now, you can start actually using themes in your app!
 Start by using
 findViewById(R.id.YOUR_VIEW_HERE).setBackgroundColor(currentTheme.colorBackground);
