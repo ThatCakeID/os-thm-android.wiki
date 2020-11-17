@@ -13,4 +13,4 @@ This code may vary on the type of view or on your usage. For example, use ``setC
 <br />
 If you have any questions about using os-thm, go ahead and post an issue by [clicking here.](https://github.com/ThatCakeID/os-thm-android/issues)
 
-[< Previous Page](https://github.com/RoblokazPlays/os-thm-android/wiki/Getting-Started) | Next Page  >
+[< Previous Page](https://github.com/ThatCakeID/os-thm-android/wiki/Getting-Started) | Next Page  >
