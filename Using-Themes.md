@@ -1,6 +1,8 @@
 Now, you can start using themes in your app!
 Start by using: <br />
-```yourview.setBackgroundColor(currentTheme.colorBackground);```
+```
+yourview.setBackgroundColor(currentTheme.colorBackground);
+```
 
 This code may vary on the type of view or on your usage. For example, use ``setColorFilter();`` to manipulate the image color inside of the ImageView, ``setBackgroundTintList(ColorStateList.valueOf());`` to change the view color if it's using a custom background, and also you surely want to replace the "colorBackground" with whatever color you want for the view.
 
