@@ -1,10 +1,10 @@
 Now, you can start actually using themes in your app!
 Start by using
-findViewById(R.id.YOUR_VIEW_HERE).setBackgroundColor(currentTheme.colorBackground);
+```yourview.setBackgroundColor(currentTheme.colorBackground);```
 
-This code may vary on the type of view. For example, use setColorFilter(); instead of setBackground(); for an ImageView.
+This code may vary on the type of view. For example, use setColorFilter(); instead of setBackgroundColor(); for an ImageView.
 
-*
+
 
 ### Color meanings
 [To view all of the colors that you can use in your app, click here.](https://github.com/ThatCakeID/os-thm-android#colors-meanings)
