@@ -1,4 +1,3 @@
-Page: Getting Started
 # os-thm
 os-thm (stands for: opensource-theme) is software that can manage, edit, import, export or remove themes. One of the os-thm's key features is that the theme can be applied globally, which means that the theme can used by apps that have already implemented os-thm. os-thm is intended to be open-source, rich, and easy to use.
 
