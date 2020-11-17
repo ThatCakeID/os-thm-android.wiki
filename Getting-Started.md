@@ -19,7 +19,7 @@ import tw.osthm.osthmManager;```
 
 Now, let's declare and initialize currentTheme.<br />
 Go into your onCreate/onStart method and enter this code:
-```OsThmTheme currentTheme = osthmEngine.getCurrentTheme();```<br />
+```OsThmTheme currentTheme = osthmEngine.getCurrentTheme();``` <br />
 You can also declare it as private or final variable type, depends on your usage.<br />
 
 Your code should look like this
