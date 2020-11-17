@@ -13,13 +13,17 @@ Start by going to an activity. For this example, let's choose MainActivity.<br /
 
 Let's start by declaring a new instance of OsThmTheme, named currentTheme.
 Add this to your imports:
-```import tw.osthm.OsThmTheme;
-import tw.osthm.osthmManager;```
+```
+import tw.osthm.OsThmTheme;
+import tw.osthm.osthmManager;
+```
 
 
 Now, let's declare and initialize currentTheme.<br />
 Go into your onCreate/onStart method and enter this code:
-```OsThmTheme currentTheme = osthmEngine.getCurrentTheme();``` <br />
+```
+OsThmTheme currentTheme = osthmEngine.getCurrentTheme();
+``` <br />
 You can also declare it as private or final variable type, depends on your usage.<br />
 
 Your code should look like this
