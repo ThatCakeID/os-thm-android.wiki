@@ -26,7 +26,7 @@ OsThmTheme currentTheme = osthmEngine.getCurrentTheme();
 ```
 You can also declare it as private or final variable type, depends on your usage.<br />
 
-Your code should look like this
+Your code should look like this if you're declaring it as private variable and you're declaring it in onCreate method.
 
 ![Finished code](https://img.booru.org/balze//images/1/46571b25dfd959b071c89fa4eaa5c143a7d3d007.png)
 
